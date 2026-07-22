@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo</title>
+</head>
+<body>
+    <h1>Welcome ,{{request.user.username}} to todo task app</h1>
+    <br>
+    <p>________________________________________________________________________________________________________</p>
+    <h1><a href="{% url 'add'  %}">Add new task</a></h1>
+    <br>
+    <h1><a href="{% url 'all_task'  %}">See all tasks</a></h1>
+    <br>
+    <form action="{% url 'logout' %}" method="POST">
+        {% csrf_token %}
+        <button type="submit">logout</button>
+    </form>
+    <form action="" method="post"></form>
+
+
+</body>
+</html>
